@@ -11,8 +11,8 @@ import (
 
 	"github.com/sashabaranov/go-openai"
 
-	"github.com/snonux/totalrecall/internal/apicircuit"
-	"github.com/snonux/totalrecall/internal/httpctx"
+	"git.buetow.org/totalrecall/internal/apicircuit"
+	"git.buetow.org/totalrecall/internal/httpctx"
 )
 
 // Compile-time check that OpenAIProvider implements the Provider interface.

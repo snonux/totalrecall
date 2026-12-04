@@ -19,14 +19,14 @@ import (
 	fynetooltip "github.com/dweymouth/fyne-tooltip"
 	ttwidget "github.com/dweymouth/fyne-tooltip/widget"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/anki"
-	"github.com/snonux/totalrecall/internal/archive"
-	"github.com/snonux/totalrecall/internal/audio"
-	appconfig "github.com/snonux/totalrecall/internal/config"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/phonetic"
-	"github.com/snonux/totalrecall/internal/translation"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/anki"
+	"git.buetow.org/totalrecall/internal/archive"
+	"git.buetow.org/totalrecall/internal/audio"
+	appconfig "git.buetow.org/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/phonetic"
+	"git.buetow.org/totalrecall/internal/translation"
 )
 
 // App is the runnable GUI application constructed at the composition root

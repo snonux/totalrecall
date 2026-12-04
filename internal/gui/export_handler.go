@@ -12,9 +12,9 @@ import (
 	"fyne.io/fyne/v2/storage"
 	"fyne.io/fyne/v2/widget"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/anki"
-	appconfig "github.com/snonux/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/anki"
+	appconfig "git.buetow.org/totalrecall/internal/config"
 )
 
 // ExportHandler owns the Export to Anki dialog and APKG/CSV export paths (SRP).

@@ -17,9 +17,9 @@ import (
 
 	"google.golang.org/genai"
 
-	"github.com/snonux/totalrecall/internal/apicircuit"
-	"github.com/snonux/totalrecall/internal/config"
-	"github.com/snonux/totalrecall/internal/httpctx"
+	"git.buetow.org/totalrecall/internal/apicircuit"
+	"git.buetow.org/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/httpctx"
 )
 
 const (

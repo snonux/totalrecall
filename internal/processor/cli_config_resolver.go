@@ -8,12 +8,12 @@ package processor
 import (
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/cli"
-	"github.com/snonux/totalrecall/internal/gui"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/phonetic"
-	"github.com/snonux/totalrecall/internal/translation"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/cli"
+	"git.buetow.org/totalrecall/internal/gui"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/phonetic"
+	"git.buetow.org/totalrecall/internal/translation"
 )
 
 // CLIConfigResolver holds the resolved CLI flags and config snapshot from the

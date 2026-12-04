@@ -6,7 +6,7 @@ import (
 
 	"fyne.io/fyne/v2"
 
-	"github.com/snonux/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal"
 )
 
 // QueueManager owns background word-job processing: card contexts, active

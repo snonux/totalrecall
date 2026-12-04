@@ -3,7 +3,7 @@ package gui
 import (
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/audio"
 )
 
 // VoiceSelector picks voice and speed for a generation run from an

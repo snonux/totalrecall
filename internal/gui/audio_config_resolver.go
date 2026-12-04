@@ -3,7 +3,7 @@ package gui
 import (
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/audio"
 )
 
 // AudioConfigResolver derives effective TTS provider settings from the GUI

@@ -10,11 +10,11 @@ import (
 
 	"fyne.io/fyne/v2"
 
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/phonetic"
-	"github.com/snonux/totalrecall/internal/registry"
-	"github.com/snonux/totalrecall/internal/translation"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/phonetic"
+	"git.buetow.org/totalrecall/internal/registry"
+	"git.buetow.org/totalrecall/internal/translation"
 )
 
 // GenerationOrchestrator coordinates audio, image, and phonetics generation

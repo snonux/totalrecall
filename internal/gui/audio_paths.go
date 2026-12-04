@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/anki"
+	"git.buetow.org/totalrecall/internal/anki"
 )
 
 // resolveSingleAudioFile resolves the en-bg audio file path for a card directory.

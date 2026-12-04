@@ -76,7 +76,7 @@ go install ./cmd/totalrecall
 
 Or install from remote repository:
 ```bash
-go install github.com/snonux/totalrecall/cmd/totalrecall@latest
+go install git.buetow.org/totalrecall/cmd/totalrecall@latest
 ```
 
 This will install the binary to `~/go/bin/totalrecall`, which should be in your PATH.

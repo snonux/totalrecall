@@ -14,9 +14,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/cli"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/registry"
+	"git.buetow.org/totalrecall/internal/cli"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/registry"
 )
 
 // downloadImagesWithTranslation downloads images for a word into its card

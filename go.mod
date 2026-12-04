@@ -1,4 +1,4 @@
-module github.com/snonux/totalrecall
+module git.buetow.org/totalrecall
 
 go 1.24.4
 

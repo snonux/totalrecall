@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/anki"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/anki"
 )
 
 // AnkiExporter generates Anki deck output using Processor state (flags, cache,

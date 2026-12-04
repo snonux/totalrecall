@@ -21,8 +21,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/cli"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/cli"
 )
 
 // audioVoicesForProvider returns all available voices for the configured provider

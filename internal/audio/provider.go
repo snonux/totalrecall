@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal/config"
-	"github.com/snonux/totalrecall/internal/registry"
+	"git.buetow.org/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/registry"
 )
 
 // Provider defines the interface for text-to-speech providers.

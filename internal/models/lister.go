@@ -11,7 +11,7 @@ import (
 	"github.com/sashabaranov/go-openai"
 	"google.golang.org/genai"
 
-	"github.com/snonux/totalrecall/internal/httpctx"
+	"git.buetow.org/totalrecall/internal/httpctx"
 )
 
 // ModelLister lists available OpenAI and Gemini models to the configured

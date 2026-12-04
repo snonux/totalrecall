@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal"
 )
 
 // Card represents a single Anki flashcard

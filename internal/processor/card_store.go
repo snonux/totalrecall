@@ -15,9 +15,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/anki"
-	"github.com/snonux/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/anki"
+	"git.buetow.org/totalrecall/internal/audio"
 )
 
 // findOrCreateWordDirectory returns the existing card directory for word

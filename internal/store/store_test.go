@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/snonux/totalrecall/internal/store"
+	"git.buetow.org/totalrecall/internal/store"
 )
 
 // TestFindCardDirectory verifies that FindCardDirectory locates a directory by

@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/snonux/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal"
 )
 
 // WordEntry represents a word with optional translation

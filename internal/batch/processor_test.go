@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/snonux/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal"
 )
 
 func TestReadBatchFile(t *testing.T) {

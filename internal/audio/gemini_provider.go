@@ -13,13 +13,13 @@ import (
 
 	"google.golang.org/genai"
 
-	"github.com/snonux/totalrecall/internal/apicircuit"
-	"github.com/snonux/totalrecall/internal/httpctx"
+	"git.buetow.org/totalrecall/internal/apicircuit"
+	"git.buetow.org/totalrecall/internal/httpctx"
 )
 
 const (
-	defaultGeminiTTSModel  = "gemini-2.5-flash-preview-tts"
-	geminiTTSLanguageCode  = "bg"
+	defaultGeminiTTSModel = "gemini-2.5-flash-preview-tts"
+	geminiTTSLanguageCode = "bg"
 	// Gemini returns mono PCM; we upsample to stereo so both channels carry audio.
 	geminiTTSChannels      = 2
 	geminiTTSSampleRate    = 24000

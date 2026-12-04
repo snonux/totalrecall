@@ -7,14 +7,14 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/cli"
-	"github.com/snonux/totalrecall/internal/httpctx"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/phonetic"
-	"github.com/snonux/totalrecall/internal/store"
-	"github.com/snonux/totalrecall/internal/translation"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/cli"
+	"git.buetow.org/totalrecall/internal/httpctx"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/phonetic"
+	"git.buetow.org/totalrecall/internal/store"
+	"git.buetow.org/totalrecall/internal/translation"
 )
 
 // Config holds all configuration-file values resolved once at startup by the
@@ -102,13 +102,13 @@ func NewProcessor(flags *cli.Flags, cfg *Config) *Processor {
 	phoneticProvider := phonetic.Provider(cfg.PhoneticProvider)
 	p := &Processor{
 		CLIConfigResolver: &CLIConfigResolver{Flags: flags, Config: cfg},
-		translator:       translation.NewTranslator(&translation.Config{Provider: translationProvider, OpenAIKey: openAIKey, GoogleAPIKey: googleAPIKey}),
-		translationCache: translation.NewTranslationCache(),
-		phoneticFetcher:  phonetic.NewFetcher(&phonetic.Config{Provider: phoneticProvider, OpenAIKey: openAIKey, GoogleAPIKey: googleAPIKey}),
-		randomIntn:       rand.Intn,
-		cardStore:        store.New(flags.OutputDir),
-		imageFactories:   image.DefaultClientFactories(),
-		newAudioProvider: audio.NewProvider,
+		translator:        translation.NewTranslator(&translation.Config{Provider: translationProvider, OpenAIKey: openAIKey, GoogleAPIKey: googleAPIKey}),
+		translationCache:  translation.NewTranslationCache(),
+		phoneticFetcher:   phonetic.NewFetcher(&phonetic.Config{Provider: phoneticProvider, OpenAIKey: openAIKey, GoogleAPIKey: googleAPIKey}),
+		randomIntn:        rand.Intn,
+		cardStore:         store.New(flags.OutputDir),
+		imageFactories:    image.DefaultClientFactories(),
+		newAudioProvider:  audio.NewProvider,
 	}
 	p.batchProcessor = &BatchProcessor{p: p}
 	p.ankiExporter = &AnkiExporter{p: p}

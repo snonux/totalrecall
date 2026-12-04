@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/totalrecall/internal"
-	"github.com/snonux/totalrecall/internal/anki"
-	"github.com/snonux/totalrecall/internal/image"
-	"github.com/snonux/totalrecall/internal/store"
+	"git.buetow.org/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal/anki"
+	"git.buetow.org/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/store"
 )
 
 // CardService manages card file discovery, directory creation, persistence,

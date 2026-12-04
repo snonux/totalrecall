@@ -10,7 +10,7 @@ import (
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/dialog"
 
-	"github.com/snonux/totalrecall/internal"
+	"git.buetow.org/totalrecall/internal"
 )
 
 // NavigationHandler owns word list navigation, loading card files from disk or

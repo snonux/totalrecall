@@ -10,8 +10,8 @@ import (
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"
 
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/config"
 )
 
 func TestCreateRootCommand(t *testing.T) {

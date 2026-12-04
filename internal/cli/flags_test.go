@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/snonux/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/audio"
 )
 
 func TestNewFlags(t *testing.T) {

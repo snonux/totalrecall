@@ -13,8 +13,8 @@ import (
 	"github.com/sashabaranov/go-openai"
 	"google.golang.org/genai"
 
-	appconfig "github.com/snonux/totalrecall/internal/config"
-	"github.com/snonux/totalrecall/internal/httpctx"
+	appconfig "git.buetow.org/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/httpctx"
 )
 
 const (

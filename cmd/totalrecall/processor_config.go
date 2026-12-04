@@ -5,8 +5,8 @@ import (
 
 	"github.com/spf13/viper"
 
-	"github.com/snonux/totalrecall/internal/cli"
-	"github.com/snonux/totalrecall/internal/processor"
+	"git.buetow.org/totalrecall/internal/cli"
+	"git.buetow.org/totalrecall/internal/processor"
 )
 
 // newProcessorConfig reads all Viper-sourced settings in a single pass and

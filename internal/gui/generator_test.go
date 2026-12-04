@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/totalrecall/internal/audio"
-	"github.com/snonux/totalrecall/internal/image"
+	"git.buetow.org/totalrecall/internal/audio"
+	"git.buetow.org/totalrecall/internal/image"
 )
 
 type fakePromptAwareImageClient struct {

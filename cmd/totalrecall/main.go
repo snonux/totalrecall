@@ -8,12 +8,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/snonux/totalrecall/internal/archive"
-	"github.com/snonux/totalrecall/internal/cli"
-	appconfig "github.com/snonux/totalrecall/internal/config"
-	"github.com/snonux/totalrecall/internal/gui"
-	"github.com/snonux/totalrecall/internal/models"
-	"github.com/snonux/totalrecall/internal/processor"
+	"git.buetow.org/totalrecall/internal/archive"
+	"git.buetow.org/totalrecall/internal/cli"
+	appconfig "git.buetow.org/totalrecall/internal/config"
+	"git.buetow.org/totalrecall/internal/gui"
+	"git.buetow.org/totalrecall/internal/models"
+	"git.buetow.org/totalrecall/internal/processor"
 )
 
 // runDeps holds injectable implementations for composition-root wiring (DIP).
